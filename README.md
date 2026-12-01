@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Kevin! 👋</h1>
 
-<h3 align="center">Software Developer in Training | Software Development Student</h3>
+<h3 align="center">Backend Developer Junior</h3>
 
 <p align="center">
   <a href="https://github.com/lllkevdev">
